@@ -1,0 +1,12 @@
+fastapi==0.165.0
+uvicorn[standard]==0.55.0
+pydantic==2.14.4
+pydantic-settings==2.16.3
+python-multipart==0.0.34
+pymupdf==2.2
+numpy>=1.26
+# --- OCR engine ---
+# CPU build of PaddlePaddle (see README for GPU):
+#   python -m pip install paddlepaddle==3.0.0 -i https://www.paddlepaddle.org.cn/packages/stable/cpu/
+paddlepaddle>=3.0.0
+paddleocr>=3.0.0

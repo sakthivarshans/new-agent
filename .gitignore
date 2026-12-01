@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv*/
+node_modules/
+.next/
+data/uploads/*
+data/outputs/*
+data/conversations/*
+data/extractions/*
+data/ocr_jobs/
+!data/*/.gitkeep
+frontend/.env.local
